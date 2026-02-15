@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+celery
+redis
+python-dotenv
+psycopg2-binary
+sqlalchemy
+langchain
+langchain-community
+langgraph
+huggingface_hub
+transformers
+pytest
